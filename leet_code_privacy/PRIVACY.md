@@ -1,8 +1,8 @@
-# Privacy Policy for LeetCode → GitHub Sync
+# Privacy Policy for Code → GitHub Sync
 
-**Last updated:** August 8, 2026
+**Last updated:** August 11, 2026
 
-LeetCode → GitHub Sync ("the extension") is a browser extension that copies a user's most recently accepted LeetCode solution into a GitHub repository the user chooses. This policy explains exactly what data the extension handles.
+Code → GitHub Sync ("the extension") is a browser extension that copies a user's most recently accepted solution from a supported coding site (LeetCode, GeeksforGeeks, HackerRank, Codeforces, or CodeChef) into a GitHub repository the user chooses. This policy explains exactly what data the extension handles.
 
 ## Data the extension stores
 
@@ -16,13 +16,14 @@ This data is stored **only on the user's own device**, inside the browser's loca
 
 ## Data the extension reads and transmits
 
-When the user clicks "Push" on a LeetCode problem page:
+When the user clicks "Push" on a supported problem page:
 
-1. The extension reads the currently active browser tab's URL (using the `activeTab` permission) to determine which LeetCode problem is open. This happens only at the moment the user interacts with the extension and is not logged, stored, or transmitted anywhere.
-2. The extension requests the user's latest accepted submission for that problem from LeetCode's own API (`leetcode.com/graphql`), using the user's existing LeetCode login session in the browser.
-3. The extension sends that submission's source code to the GitHub repository the user configured, via GitHub's official API (`api.github.com`), using the user's GitHub token.
+1. The extension reads the currently active browser tab's URL (using the `activeTab` permission) to determine which problem, on which supported site, is open. This happens only at the moment the user interacts with the extension and is not logged, stored, or transmitted anywhere.
+2. For LeetCode, the extension requests the user's latest accepted submission for that problem from LeetCode's own API (`leetcode.com/graphql`), using the user's existing LeetCode login session in the browser.
+3. For GeeksforGeeks, HackerRank, Codeforces, and CodeChef — none of which expose a public API for retrieving submission source — the extension instead reads the code currently shown in that page's on-screen code editor (using the `scripting` permission), at the moment the user clicks "Push." This is the same code the user can already see rendered in their own browser tab; nothing is read from any other tab or page.
+4. The extension sends that source code to the GitHub repository the user configured, via GitHub's official API (`api.github.com`), using the user's GitHub token.
 
-No data is sent to the developer of this extension or to any third party other than LeetCode and GitHub — the two services the extension exists to connect, at the user's explicit action.
+No data is sent to the developer of this extension or to any third party other than the supported coding site and GitHub — the services the extension exists to connect, at the user's explicit action.
 
 ## Data we do not collect
 
